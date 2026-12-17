@@ -2,7 +2,7 @@
 
 Systems Architect & Security Engineer | São Paulo, Brazil (UTC-3, full overlap with US Eastern and European hours)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Filipe_Ribeiro-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-ribeiro-382b25376/) [![Live Architecture Stage](https://img.shields.io/badge/Live_Vitrine-kalopsia.me-08142C?style=flat-square)](https://kalopsia.me) [![Email](https://img.shields.io/badge/Email-frds3445%40gmail.com-163264?style=flat-square)](mailto:frds3445@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Filipe_Ribeiro-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-ribeiro-eng/) [![Live Architecture Stage](https://img.shields.io/badge/Live_Vitrine-kalopsia.me-08142C?style=flat-square)](https://kalopsia.me) [![Email](https://img.shields.io/badge/Email-frds3445%40gmail.com-163264?style=flat-square)](mailto:frds3445@gmail.com)
 
 ## Engineering Focus
 
