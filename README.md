@@ -31,9 +31,9 @@ Seven standalone reference implementations distilled from production systems and
 3. [tari-project/tari-ootle#3689](https://github.com/tari-project/tari-ootle/pull/3689): `fix(template_abi): panic on truncated length prefix in next_arg and check overflow in encode_v1_packed_size` (WASM ABI memory safety in Rust)
 4. [tari-project/tari-ootle#3688](https://github.com/tari-project/tari-ootle/pull/3688): `fix(ootle_sdk_core): validate final_decision and preserve abort_code when execution_result is None` (Consensus state integrity in Rust)
 5. [tari-project/tari-ootle#3685](https://github.com/tari-project/tari-ootle/pull/3685): `fix(wallet_cli): fix submit fee panic and manifest blobs, duplicate pay_fee, and --dump-outputs-into` (Fee-intent transaction execution in Rust)
-6. [neo-project/neo#4868](https://github.com/neo-project/neo/pull/4868): `Validate committee-only native methods before argument conversion` (Layer-1 VM DoS and stack-state fix merged from coordinated disclosure on pre-authorization `ECPoint[]` decompression)
+6. [neo-project/neo#4868](https://github.com/neo-project/neo/pull/4868): `Validate committee-only native methods before argument conversion` (Layer-1 VM pre-authorization `ECPoint[]` decompression and `EvaluationStack` state guard in C#)
 
-**Coordinated Vulnerability Disclosures & Cryptographic Audits:** Beyond public upstream merges, I have `6` accepted High-severity private security advisories currently under maintainer embargo across Rust BFT consensus, P2P framing, WASM substate execution, and FHE zero-knowledge proof libraries (plus `1` patched Layer-1 advisory awaiting publication), alongside [12 public post-quantum Bitcoin (`BIP-360 P2MR / SHRINCS`) and DeFi invariant verification gists](https://gist.github.com/frds3445).
+Alongside upstream patches and standalone repositories, I publish [12 cryptographic and formal-invariant verification gists](https://gist.github.com/frds3445) covering post-quantum Bitcoin (`BIP-360 P2MR / SHRINCS`) and deterministic DeFi state checks.
 
 Full public contribution history: [Merged External PRs (`frds3445`)](https://github.com/pulls?q=is%3Apr+author%3Afrds3445+is%3Amerged+-user%3Afrds3445)
 
