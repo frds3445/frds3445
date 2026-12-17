@@ -1,52 +1,44 @@
 # Filipe Ribeiro
 
-**Lead Software Engineer & Systems Architect** | São Paulo, Brazil (`UTC-3`, full overlap with US Eastern & European hours)
+Senior Systems Architect and Full-Stack Engineer | São Paulo, Brazil (UTC-3, full overlap with US Eastern and European hours)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Filipe_Ribeiro-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-ribeiro-382b25376/) [![Live Architecture Stage](https://img.shields.io/badge/Live_Vitrine-kalopsia.me-08142C?style=flat-square)](https://kalopsia.me) [![Email](https://img.shields.io/badge/Email-devfiliperibeiro%40gmail.com-163264?style=flat-square)](mailto:devfiliperibeiro@gmail.com)
 
----
+## Engineering Focus
 
-### Production Systems Profile
+I build and maintain multi-tenant PostgreSQL and TypeScript backends, sandboxed AI tool gateways, and Cloudflare Edge services.
 
-Full-stack systems architect specializing in multi-tenant **TypeScript / PostgreSQL** platforms, **AI agent runtime security (`MCP` & `LangGraph`)**, **Cloudflare Edge** infrastructure, and **Linux / Docker** operations.
+My production background spans multi-tenant platforms exceeding 100 PostgreSQL tables and roughly 20 containerized Linux and Docker services (`TypeScript`, `Next.js`, `React`, `Drizzle ORM`), covering WebSocket event hubs, chunked media upload pipelines, payment webhooks, and integer-cents financial ledger reconciliation. In agent tooling, I work with persistent state graphs (`LangGraph`), Model Context Protocol (`MCP`) permission boundaries, Linux namespace sandboxing (`bubblewrap`, `PEP 578`), and local vector/embedding runtimes (`ONNX Runtime`). At the network edge and L2 layer, I write zero-dependency binary wire codecs, Web Crypto authentication primitives, and security fixes for Rust smart-contract runtimes.
 
-- **Multi-Tenant Web Platforms & Real-Time Operations:** Architect and operate production ecosystems backed by **100+ PostgreSQL tables** and **~20 containerized Linux/Docker services** (`TypeScript`, `Next.js`, `React`, `Drizzle ORM`), covering real-time WebSockets RBAC CRMs, chunked media pipelines, webhook billing/licensing engines, and automated PDF/spreadsheet reconciliation.
-- **Governed Multi-Agent AI Infrastructure (`MCP`, `LangGraph`, `Python`):** Production stateful orchestration persisted in PostgreSQL, custom **Model Context Protocol (MCP)** gateways with tool-call auditing, long-term memory (`Mem0`), local embeddings (`ONNX Runtime`), observability (`Langfuse`), and Python media microservices.
-- **Serverless Edge & Systems Security (`Cloudflare Workers`, `Rust`, `Linux`):** Zero-dependency binary Protocol Buffer codecs, SQL-to-KV failover proxies, Linux `Bubblewrap` / `PEP 578` sandboxes, and upstream Rust consensus/WASM ABI security patches merged into open-source Layer-2 protocols.
+## Open-Source Engineering Suite (MIT)
 
----
+Six standalone reference implementations distilled from production systems without leaking proprietary source code or live credentials:
 
-### Reference Open-Source Engineering Suite (Zero-Dependency / MIT)
-
-Core standalone architectures distilled from production systems without leaking private client code or live credentials:
-
-| Repository | Stack | Engineering Focus | Live Demo / Verification |
+| Repository | Stack | Core Mechanisms | CI Verification |
 | :--- | :--- | :--- | :--- |
-| **[aegis-mcp-sandbox](https://github.com/frds3445/aegis-mcp-sandbox)** | Python 3.10+ (Stdlib) | `Bubblewrap` namespaces, irreversible `PEP 578` runtime hook, in-RAM AST gadget verifier, `HMAC-SHA256` chained MCP JSON-RPC gateway | `4/4` unit tests (`unittest`) |
-| **[edge-resilience-kit](https://github.com/frds3445/edge-resilience-kit)** | TypeScript / Web Crypto | Cloudflare D1/SQL-to-KV write-through circuit breaker, binary `Protobuf` wire codec, `PBKDF2`/`JWT` without fallbacks, OWASP proxy headers | `4/4` tests (`node --test`) |
-| **[ootle-guard](https://github.com/frds3445/ootle-guard)** | Rust / WASM / CBOR | Pre-flight manifest firewall, RFC 8949 bounded CBOR substate inspector, time-locked circuit-breaker treasury contract | [Live App](https://frds3445.github.io/ootle-guard/) (`cargo test` + Node) |
-| **[zero-dep-pdf-ledger](https://github.com/frds3445/zero-dep-pdf-ledger)** | TypeScript / Web Streams | Native `DecompressionStream` PDF `/FlateDecode` parser, integer-cents multi-account ledger, Crockford Base32 `HMAC-SHA256` seals | `3/3` tests (`node --test`) |
-| **[pg-bidirectional-jwt-sync](https://github.com/frds3445/pg-bidirectional-jwt-sync)** | PostgreSQL / TypeScript | Bidirectional `SECURITY DEFINER` triggers keeping `FORCE RLS` domain tables as SSOT while projecting claims for 0ms Edge auth | `2/2` contract tests (`node --test`) |
-| **[jwst-spectral-sonification](https://github.com/frds3445/jwst-spectral-sonification)** | TypeScript / React / WebAudio | Real-time cylindrical cavity DSP synthesizer over MAST/STScI & NASA PSG exoplanet spectra with Popperian bare-rock control | [Live Synthesizer](https://kalopsia.me/jwst) |
+| [aegis-mcp-sandbox](https://github.com/frds3445/aegis-mcp-sandbox) | Python 3.12 (Stdlib) | Linux `bwrap` namespaces with linker env scrubbing, irreversible `PEP 578` `os.open`/realpath hook, AST verifier | `6/6` tests (`unittest`) |
+| [edge-resilience-kit](https://github.com/frds3445/edge-resilience-kit) | TypeScript / Web Crypto | SQL-to-KV timeout circuit breaker, 5-byte bounded `Protobuf` codec, RFC 8725 `HS256` JWT / `PBKDF2`, strict headers | `6/6` tests (`node --test`) |
+| [ootle-guard](https://github.com/frds3445/ootle-guard) | Rust / ES2022 / CBOR | Pre-flight manifest firewall, FIPS 180-4 SHA-256 commitment vault, RFC 8949 CBOR inspector ([Live Workbench](https://frds3445.github.io/ootle-guard/)) | `8/8` Rust tests + Node suite |
+| [zero-dep-pdf-ledger](https://github.com/frds3445/zero-dep-pdf-ledger) | TypeScript / Web Streams | Native `DecompressionStream` `/FlateDecode` parser (8 MiB CWE-409 limit), integer-cents ledger, Crockford `HMAC-SHA256` seals | `5/5` tests (`node --test`) |
+| [pg-bidirectional-jwt-sync](https://github.com/frds3445/pg-bidirectional-jwt-sync) | PostgreSQL / TypeScript | `SECURITY DEFINER` triggers (`search_path = ''`, revoked public execute) keeping `FORCE RLS` domain tables in sync with Edge JWT claims | `4/4` tests (`node --test`) |
+| [jwst-spectral-sonification](https://github.com/frds3445/jwst-spectral-sonification) | TypeScript / React 19 / WebAudio | Real-time cylindrical DSP synthesizer and statistical comparison over archival JWST exoplanet spectra ([Live App](https://kalopsia.me/jwst)) | `4/4` DSP tests + Vite build |
 
----
+## Selected Merged Upstream Pull Requests
 
-### Selected Merged Upstream Security & Systems Pull Requests
+1. [tari-project/tari-ootle#3711](https://github.com/tari-project/tari-ootle/pull/3711): `fix(transaction): cap serde deserialization of Blobs, BlobHashes, and blob_sizes at MAX_BLOBS` (DoS and unbounded allocation guard)
+2. [tari-project/tari-ootle#3710](https://github.com/tari-project/tari-ootle/pull/3710): `fix(engine_types): validate revealed amounts and balance proof encoding before statement crypto` (Cryptographic boundary checks)
+3. [tari-project/tari-ootle#3689](https://github.com/tari-project/tari-ootle/pull/3689): `fix(template_abi): panic on truncated length prefix in next_arg and check overflow in encode_v1_packed_size` (WASM ABI memory safety)
+4. [tari-project/tari-ootle#3688](https://github.com/tari-project/tari-ootle/pull/3688): `fix(ootle_sdk_core): validate final_decision and preserve abort_code when execution_result is None` (Consensus state integrity)
+5. [tari-project/tari-ootle#3685](https://github.com/tari-project/tari-ootle/pull/3685): `fix(wallet_cli): fix submit fee panic and manifest blobs, duplicate pay_fee, and --dump-outputs-into` (Fee-intent transaction execution)
 
-- **[tari-project/tari-ootle#3711](https://github.com/tari-project/tari-ootle/pull/3711)** | `fix(transaction): cap serde deserialization of Blobs, BlobHashes, and blob_sizes at MAX_BLOBS` *(DoS / unbounded allocation prevention)*
-- **[tari-project/tari-ootle#3710](https://github.com/tari-project/tari-ootle/pull/3710)** | `fix(engine_types): validate revealed amounts and balance proof encoding before statement crypto` *(Cryptographic boundary validation)*
-- **[tari-project/tari-ootle#3689](https://github.com/tari-project/tari-ootle/pull/3689)** | `fix(template_abi): panic on truncated length prefix in next_arg and check overflow in encode_v1_packed_size` *(WASM ABI memory/panic hardening)*
-- **[tari-project/tari-ootle#3688](https://github.com/tari-project/tari-ootle/pull/3688)** | `fix(ootle_sdk_core): validate final_decision and preserve abort_code when execution_result is None` *(Consensus execution state integrity)*
-- **[tari-project/tari-ootle#3685](https://github.com/tari-project/tari-ootle/pull/3685)** | `fix(wallet_cli): fix submit fee panic and manifest blobs, duplicate pay_fee, and --dump-outputs-into` *(Transaction fee-intent correctness)*
+Full external contribution history: [Merged External PRs (`frds3445`)](https://github.com/pulls?q=is%3Apr+author%3Afrds3445+is%3Amerged+-user%3Afrds3445)
 
-Browse all merged external contributions: [Merged External PRs (`frds3445`)](https://github.com/pulls?q=is%3Apr+author%3Afrds3445+is%3Amerged+-user%3Afrds3445)
+## Technical Stack
 
----
-
-### Core Technical Stack
-
-- **Languages:** TypeScript, Python, SQL (PostgreSQL), Rust, Go
-- **Web & Edge:** Next.js, React 19, Node.js, WebSockets, Cloudflare Workers / Pages / D1 / KV, WebAudio API
-- **Data & Security:** PostgreSQL (`RLS`, triggers, composite B-tree tuning), Drizzle ORM, Web Crypto (`PBKDF2`, `HMAC-SHA256`), `Bubblewrap`, `PEP 578`, RFC 8949 CBOR, Protocol Buffers
-- **AI & Agent Infrastructure:** Model Context Protocol (`MCP`), `LangGraph`, `Mem0`, `ONNX Runtime`, `Langfuse`
-- **Operations:** Linux, Docker, CI/CD, Grafana Loki, Sentry, OpenTelemetry
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | TypeScript, Python, SQL (PostgreSQL), Rust, Go |
+| Web and Edge | Next.js, React 19, Node.js, WebSockets, Cloudflare Workers, Pages, D1, KV, WebAudio API |
+| Data and Security | PostgreSQL (`RLS`, triggers, B-tree indexing), Drizzle ORM, Web Crypto (`PBKDF2`, `HMAC-SHA256`), `bubblewrap`, `PEP 578`, RFC 8949 CBOR |
+| Agent Infrastructure | Model Context Protocol (`MCP`), `LangGraph`, `Mem0`, `ONNX Runtime`, `Langfuse` |
+| Systems and Ops | Linux, Docker, GitHub Actions (`ubuntu-latest`, SHA-pinned actions), Grafana Loki, Sentry, OpenTelemetry |
